@@ -1,0 +1,57 @@
+version: "3.1"
+
+rules:
+
+  # --- SALUDO ---
+  - rule: Saludo por defecto
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # --- DESPEDIDA ---
+  - rule: Despedida
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+    wait_for_user_input: false
+
+  # --- PREGUNTAR POR MEDICAMENTOS ---
+  - rule: Preguntar por medicamentos
+    steps:
+      - intent: ask_medication
+      - action: utter_ask_medication
+
+  # --- PREGUNTAR POR SALUD ---
+  - rule: Preguntar por estado de salud
+    steps:
+      - intent: ask_health
+      - action: utter_ask_health
+
+  # --- EXPRESAR EMOCIÓN ---
+  - rule: Expresar emoción (empatía)
+    steps:
+      - intent: express_emotion
+      - action: utter_empathy_response
+
+  # --- EMERGENCIA DETECTADA ---
+  - rule: Emergencia detectada
+    steps:
+      - intent: emergency_detected
+      - action: utter_emergency_detected
+      - action: action_send_emergency_sms
+
+  # --- FORMA DE CIERRE DE CONVERSACIÓN ---
+  - rule: Forma de cierre de conversación
+    condition:
+      - active_loop: null
+      - slot_was_set:
+        - requested_slot: null
+    steps:
+      - action: action_listen
+    wait_for_user_input: true
+
+  # --- RESPUESTA POR DEFECTO (fuera de alcance) ---
+  - rule: Respuesta fuera de alcance
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope

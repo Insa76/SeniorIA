@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: senioria-bot
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt && rasa train"
+    startCommand: "rasa run --model models --port $PORT --credentials credentials.yml"
+
+  - type: webhook
+    name: senioria-actions
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "rasa run actions --port $PORT"

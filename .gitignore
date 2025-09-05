@@ -1,0 +1,54 @@
+# Entorno virtual
+venv/
+env/
+env2/
+.venv/
+ENV/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.so
+.DS_Store
+.Python
+
+# Logs
+logs/
+*.log
+
+# Variables de entorno
+.env
+.env.local
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints
+
+# Archivos grandes
+*.dll
+*.lib
+*.whl
+*.tgz
+*.zip
+*.tar.gz
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnpm-debug.log
+credentials.yml

@@ -1,0 +1,134 @@
+version: "3.1"
+
+nlu:
+
+  # --- SALUDO ---
+  - intent: greet
+    examples: |
+      - Hola
+      - Buen día
+      - ¿Cómo estás?
+      - Qué tal
+      - Hola, ¿me escuchas?
+      - Buenos días
+      - Buenas tardes
+      - Me alegra verte
+
+  # --- DESPEDIDA ---
+  - intent: goodbye
+    examples: |
+      - Adiós
+      - Chau
+      - Hasta luego
+      - Me voy a dormir
+      - Gracias, ya no necesito ayuda
+      - Me voy a acostar
+      - Ya me voy
+      - Gracias por todo
+
+  # --- EMERGENCIAS ---
+  - intent: emergency_detected
+    examples: |
+      - Me duele el pecho
+      - No puedo respirar
+      - Necesito ayuda
+      - Llama a mi hijo
+      - Me caí y no puedo levantarme
+      - Me desmayé
+      - Ayúdame por favor
+      - Me siento muy mal
+      - Tengo mucho dolor
+      - Creo que tuve un infarto
+      - No me siento bien
+      - Me mareé
+      - Me descompuse
+      - Necesito un doctor
+      - Llama a una ambulancia
+      - No puedo moverme
+      - Me siento débil
+      - Algo anda mal
+
+  # --- PREGUNTAR POR MEDICAMENTOS ---
+  - intent: ask_medication
+    examples: |
+      - ¿Cuándo tomo mis pastillas?
+      - ¿Qué medicamentos debo tomar?
+      - Recordatorios de pastillas
+      - ¿Ya es hora de mis medicamentos?
+      - ¿Qué pastillas tomo ahora?
+      - ¿Qué debo tomar hoy?
+      - ¿Cuál es mi medicación?
+      - ¿Ya tomé mis pastillas?
+      - Necesito recordatorio de medicamentos
+      - ¿Qué tomo para la presión?
+
+  # --- PREGUNTAR POR SALUD ---
+  - intent: ask_health
+    examples: |
+      - ¿Cómo estoy?
+      - ¿Estoy bien?
+      - ¿Tengo fiebre?
+      - ¿Mi presión está bien?
+      - ¿Cómo está mi salud?
+      - ¿Estoy estable?
+      - ¿Me revisaste hoy?
+      - ¿Hay algo que deba saber?
+      - ¿Me siento mejor?
+      - ¿Estoy mejor que ayer?
+
+  # --- EXPRESAR EMOCIÓN ---
+  - intent: express_emotion
+    examples: |
+      - Me siento triste
+      - Estoy feliz
+      - Tengo miedo
+      - Me siento solo
+      - Estoy enojado
+      - Me siento aburrido
+      - Estoy preocupado
+      - Me siento ansioso
+      - No quiero hablar
+      - Nadie me visita
+      - Me siento olvidado
+      - Estoy contento
+      - Hoy me siento bien
+      - Me alegra tu voz
+
+  # --- FUERA DE ALCANCE ---
+  - intent: out_of_scope
+    examples: |
+      - Hablame de política
+      - Cuéntame un chiste
+      - Qué hora es en Japón
+      - Quién ganó el mundial
+      - Juega conmigo
+      - Cántame una canción
+      - Cuéntame un cuento
+      - Habla más lento
+      - No entiendo lo que dices
+      - Repite eso
+      - No te escucho bien
+
+  # --- PREGUNTAR POR EL BOT ---
+  - intent: ask_about_bot
+    examples: |
+      - ¿Quién eres?
+      - ¿Qué puedes hacer?
+      - Eres un robot?
+      - ¿Quién te creó?
+      - ¿Eres mi asistente?
+      - ¿Me puedes ayudar?
+      - ¿Estás vivo?
+      - Eres inteligente?
+
+  # --- PEDIR AYUDA ---
+  - intent: ask_for_help
+    examples: |
+      - Necesito ayuda
+      - Ayúdame
+      - No sé qué hacer
+      - Por favor, ayuda
+      - Alguien que me escuche
+      - No puedo solo
+      - Necesito que me acompañes
+      - ¿Puedes llamar a alguien?

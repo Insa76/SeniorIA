@@ -1,0 +1,78 @@
+version: "3.1"
+
+stories:
+
+  # --- HISTORIA 1: Saludo básico ---
+  - story: Saludo inicial
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # --- HISTORIA 2: Emergencia detectada ---
+  - story: Emergencia detectada
+    steps:
+      - intent: emergency_detected
+      - action: utter_emergency_detected
+      - action: action_send_emergency_sms
+
+  # --- HISTORIA 3: Preguntar por medicamentos ---
+  - story: Preguntar por medicamentos
+    steps:
+      - intent: ask_medication
+      - action: utter_ask_medication
+
+  # --- HISTORIA 4: Preguntar por salud ---
+  - story: Preguntar por estado de salud
+    steps:
+      - intent: ask_health
+      - action: utter_ask_health
+
+  # --- HISTORIA 5: Expresar emoción ---
+  - story: Expresar emoción negativa
+    steps:
+      - intent: express_emotion
+      - action: utter_empathy_response
+
+  # --- HISTORIA 6: Saludo + Pregunta de salud ---
+  - story: Saludo y pregunta de salud
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_health
+      - action: utter_ask_health
+
+  # --- HISTORIA 7: Emergencia tras expresar emoción ---
+  - story: Emoción negativa seguida de emergencia
+    steps:
+      - intent: express_emotion
+      - action: utter_empathy_response
+      - intent: emergency_detected
+      - action: utter_emergency_detected
+      - action: action_send_emergency_sms
+
+  # --- HISTORIA 8: Pregunta de medicamentos tras saludo ---
+  - story: Saludo y pregunta de medicamentos
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_medication
+      - action: utter_ask_medication
+
+  # --- HISTORIA 9: Conversación larga con múltiples intenciones ---
+  - story: Conversación completa con seguimiento
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: express_emotion
+      - action: utter_empathy_response
+      - intent: ask_health
+      - action: utter_ask_health
+      - intent: emergency_detected
+      - action: utter_emergency_detected
+      - action: action_send_emergency_sms
+
+  # --- HISTORIA 10: Despedida ---
+  - story: Despedida del usuario
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye

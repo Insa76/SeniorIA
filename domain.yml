@@ -1,0 +1,27 @@
+version: "3.1"
+
+intents:
+  - greet
+  - emergency_detected
+  - ask_medication
+  - ask_health
+  - express_emotion
+
+responses:
+  utter_greet:
+    - text: "¡Hola! Soy tu asistente personal."
+  utter_emergency_detected:
+    - text: "Entiendo que no te sientas bien. Voy a avisar inmediatamente a tu familia."
+  utter_ask_medication:
+    - text: "Tus medicamentos son: Aspirina 10mg cada 8 horas."
+  utter_ask_health:
+    - text: "Tu estado de salud es estable. ¿En qué más puedo ayudarte?"
+  utter_empathy_response:
+    - text: "Lo siento que no te sientas bien. Estoy aquí para ayudarte."
+
+actions:
+  - action_send_emergency_sms
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
